@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Atom</string>
+    <string name="change">修改服务器地址</string>
+    <string name="server">SPlayer-Atom 服务器</string>
+    <string name="server_gesture">长按页面顶部正中 2 秒，可修改服务器地址。</string>
+    <string name="hint">http://atom.local:8080</string>
+    <string name="invalid">请输入有效的 HTTP 或 HTTPS 地址</string>
+    <string name="connect">保存并连接</string>
+    <string name="error">无法加载服务器页面</string>
+    <string name="retry">重新连接</string>
+</resources>

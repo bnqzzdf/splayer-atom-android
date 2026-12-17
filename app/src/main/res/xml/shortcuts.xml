@@ -1,0 +1,7 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="server" android:shortcutShortLabel="@string/change">
+        <intent android:action="org.splayer.atom.CONFIGURE"
+            android:targetPackage="org.splayer.atom"
+            android:targetClass="org.splayer.atom.MainActivity" />
+    </shortcut>
+</shortcuts>

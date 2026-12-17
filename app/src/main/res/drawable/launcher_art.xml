@@ -1,0 +1,8 @@
+<!-- Center the disc, whose hub is 56.4% down the original image.
+     Leave clearance for the top of the note under round launcher masks. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@mipmap/ic_foreground"
+    android:insetLeft="3.5%"
+    android:insetRight="3.5%"
+    android:insetTop="0.2%"
+    android:insetBottom="6.8%" />
